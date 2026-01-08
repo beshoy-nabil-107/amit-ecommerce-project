@@ -24,3 +24,4 @@ Follow these steps to run the project locally:
 1. Clone the repository:
    ```bash
    git clone [https://github.com/beshoy-nabil-107/amit-ecommerce-project.git]
+Live Demo [https://amit-ecommerce-project.vercel.app/]
